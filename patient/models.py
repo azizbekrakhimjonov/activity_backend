@@ -172,7 +172,7 @@ class PatientData(models.Model):
     eimfs_duration = models.TextField(blank=True, null=True)
     eimfs_duration_description = models.TextField(blank=True, null=True)
 
-
+    polymicrogyria = models.BooleanField(blank=True, null=True)
     eoee_duration = models.TextField(blank=True, null=True)
     eoee_duration_description = models.TextField(blank=True, null=True)
     infantiles_duration = models.TextField(blank=True, null=True)
